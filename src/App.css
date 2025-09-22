@@ -1,0 +1,45 @@
+.App {
+  min-height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  text-align: center;
+}
+
+.App-header h1 {
+  margin: 0 0 20px 0;
+  font-size: 2em;
+}
+
+.main-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.characters-section {
+  flex: 2;
+}
+
+.favorites-section {
+  flex: 1;
+  min-width: 300px;
+}
+
+.characters-section h2,
+.favorites-section h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+}

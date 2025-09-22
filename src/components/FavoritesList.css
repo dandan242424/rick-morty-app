@@ -1,0 +1,79 @@
+.favorites-list {
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  padding: 15px;
+  min-height: 300px;
+}
+
+.color-picker-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.color-picker-container label {
+  font-size: 14px;
+  color: #666;
+}
+
+.color-picker-container input[type="color"] {
+  cursor: pointer;
+  border: none;
+  width: 40px;
+  height: 30px;
+}
+
+.empty-favorites {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+.favorites-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.favorite-item {
+  display: flex;
+  gap: 10px;
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  align-items: center;
+}
+
+.favorite-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.favorite-info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.favorite-info h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.remove-btn {
+  padding: 6px 12px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.remove-btn:hover {
+  background-color: #da190b;
+}
